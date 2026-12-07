@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23f0a26a' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23f0a26a'/%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RightWheel · Car Buyer Questionnaire</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%2360A5FA' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%2360A5FA'/%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PickWise Cars · Car Buyer Questionnaire</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbfaf7;--fg:#14213d;--muted:#5b6475;--line:#e3e7ee;--card:#ffffff;--acc:#c2611f;--acc-soft:#fff4ec;--ok:#2f7d5b;--warn:#b45309;--bad:#c2410c;--navy:#14213d;color-scheme:light}
+:root{--bg:#F6F9FD;--fg:#0F172A;--muted:#475569;--line:#DCE6F2;--card:#ffffff;--acc:#2563EB;--acc-soft:#EBF2FF;--ok:#047857;--warn:#b45309;--bad:#DC2626;--navy:#0F172A;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 main{max-width:720px;margin:0 auto;padding:0 16px 120px}
@@ -32,7 +32,7 @@ main{max-width:720px;margin:0 auto;padding:0 16px 120px}
 .q .n{color:var(--muted);font-weight:500;margin-right:6px}
 .req:after{content:" *";color:var(--bad)}
 .w{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:2px;background:var(--bg);color:var(--muted);white-space:nowrap}
-.w5{background:#fdecec;color:#b42318}.w4{background:#fff4e5;color:#b45309}
+.w5{background:#FEECEC;color:#DC2626}.w4{background:#EBF2FF;color:#b45309}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row .q{margin-bottom:14px}
 @media(max-width:560px){.row{grid-template-columns:1fr;gap:0}.hero h1{font-size:25px}}
 input[type=number],input[type=text],input[type=email]{width:100%;padding:13px 14px;font:inherit;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);outline:none;transition:border-color .15s}
@@ -70,25 +70,25 @@ button:disabled{opacity:.4;cursor:default}
 .sample-tx{flex:1;display:flex;flex-direction:column;gap:2px}.sample-tx span{font-size:13px;color:var(--muted);line-height:1.45}
 .sample-go{flex:none;font-weight:600;color:var(--acc);font-size:14px}
 @media(max-width:560px){.sample-go{display:none}}
-h1,h2,.step-head h2{font-family:'Space Grotesk',Inter,sans-serif}
-.topnav{background:var(--navy);color:#f7f5f0}
+h1,h2,.step-head h2{font-family:'Plus Jakarta Sans',Inter,sans-serif}
+.topnav{background:var(--navy);color:#F6F9FD}
 .topnav .in{max-width:720px;margin:0 auto;padding:0 16px;height:60px;display:flex;align-items:center;justify-content:space-between}
 .topnav a{color:inherit;text-decoration:none}
-.topnav .logo{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:19px;display:flex;align-items:center;gap:10px}
+.topnav .logo{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:700;font-size:19px;display:flex;align-items:center;gap:10px}
 .topnav .logo i{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center;font-style:normal;font-size:15px}
 .topnav .home{font-size:14px;opacity:.85}.topnav .home:hover{opacity:1}
 .hero .eb{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
-button:not(.ghost){box-shadow:0 6px 18px rgba(194,97,31,.25)}
+button:not(.ghost){box-shadow:0 6px 18px rgba(37,99,235,.25)}
 #thanks{display:none;max-width:760px;margin:10px auto 60px}
 #thanks .tk-hero{text-align:center;padding:36px 20px 10px}
 #thanks .tick{width:68px;height:68px;border-radius:50%;background:var(--ok);color:#fff;font-size:36px;line-height:68px;margin:0 auto 14px}
-#thanks h2{font-family:'Space Grotesk',Inter,sans-serif;font-size:30px;margin:0 0 6px}
+#thanks h2{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:30px;margin:0 0 6px}
 #thanks .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px}
 #thanks .card h3{margin:0 0 12px;font-size:18px}
 #thanks ol.next{margin:0;padding-left:20px;line-height:1.7}
 #thanks .fq{margin:16px 0}#thanks .fq>b{display:block;margin-bottom:8px;font-size:15px}
-#thanks .stars button{font-size:32px;background:none;border:0;color:#d6dae2;cursor:pointer;padding:0 3px;line-height:1}
-#thanks .stars button.on{color:#f59e0b}
+#thanks .stars button{font-size:32px;background:none;border:0;color:#DCE6F2;cursor:pointer;padding:0 3px;line-height:1}
+#thanks .stars button.on{color:#F59E0B}
 #thanks .pills{display:flex;flex-wrap:wrap;gap:8px}
 #thanks .pills label{border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px;background:#fff}
 #thanks .pills input{display:none}#thanks .pills label:has(input:checked){background:var(--acc-soft);border-color:var(--acc);color:var(--acc);font-weight:600}
@@ -96,11 +96,11 @@ button:not(.ghost){box-shadow:0 6px 18px rgba(194,97,31,.25)}
 #thanks .fb-btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-weight:600;font-size:15px;cursor:pointer}
 #thanks .fb-err{color:var(--bad);font-size:14px;display:none}
 #thanks .fb-done{display:none;text-align:center;padding:10px 0}
-</style><style id="dbk-css">.dbk{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted);cursor:pointer;user-select:none}.dbk input{width:17px;height:17px;accent-color:#b42318;margin:0}.q[data-db="1"]{border-color:#f1b8b8;box-shadow:0 0 0 1px #f1b8b8}.q[data-db="1"] .dbk{color:#b42318;font-weight:600}</style></head><body><div class="topnav"><div class="in"><a class="logo" href="https://aarjav11-ux.github.io/cars/"><i>🚗</i>RightWheel</a><a class="home" href="https://aarjav11-ux.github.io/cars/">← Back to RightWheel</a></div></div><main>
+</style><style id="dbk-css">.dbk{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted);cursor:pointer;user-select:none}.dbk input{width:17px;height:17px;accent-color:#DC2626;margin:0}.q[data-db="1"]{border-color:#f1b8b8;box-shadow:0 0 0 1px #f1b8b8}.q[data-db="1"] .dbk{color:#DC2626;font-weight:600}</style><style id="pw-theme">:root{--pw-accent:#2563EB;--pw-teal:#0D9488}body{font-family:"DM Sans",Inter,system-ui,sans-serif}h1,h2,h3,h4,.logo{font-family:"Plus Jakarta Sans","DM Sans",sans-serif!important;letter-spacing:-.02em}.pw-logo{display:inline-flex;align-items:center;gap:8px;font-weight:700}.topnav{background:#fff!important;color:#0F172A!important;border-bottom:1px solid #DCE6F2}.topnav a{color:#0F172A!important}.btn,button{border-radius:9999px}</style></head><body><div class="topnav"><div class="in"><a class="logo" href="https://aarjav11-ux.github.io/cars/"><span class="pw-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="26" height="26" fill="none" aria-hidden="true"><path d="M53.4 34A21.5 21.5 0 1 1 30 10.6" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/><path d="M11.5 32H22.5" stroke="#2563EB" stroke-width="5.4" stroke-linecap="round"/><path d="M32 41.5V52.5" stroke="#2563EB" stroke-width="5.4" stroke-linecap="round"/><path d="M32 32L48.5 15.5" stroke="#0D9488" stroke-width="5.4" stroke-linecap="round"/><path d="M40.5 15.5H48.5V23.5" stroke="#0D9488" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="32" r="5" fill="#0D9488"/></svg>PickWise Cars</span></a><a class="home" href="https://aarjav11-ux.github.io/cars/">← Back to PickWise Cars</a></div></div><main>
 <header class="hero">
 <span class="eb">Booking se pehle ek baar</span>
 <h1>Find the right car for you</h1>
-<p>Answer a few questions about your budget, driving and family. We’ll email you a personalised report with three recommended cars.</p><div class="price" style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px;flex-wrap:wrap"><span style="font-size:20px;color:#6b7280;text-decoration:line-through">₹999</span><span style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:#c2611f">Free</span><span style="background:#ecf7f1;color:#2f7d5b;font-weight:700;font-size:13px;border-radius:99px;padding:4px 12px">First report free</span></div><p style="margin-top:8px;font-size:14px">Not sure how much car you can afford? <a href="https://aarjav11-ux.github.io/car-budget/" style="color:var(--acc);font-weight:600">Take the Car Budget Check first →</a> · Already have cars in mind? <a href="https://aarjav11-ux.github.io/secondopinion/" style="color:#c2611f;font-weight:600">Get a quick second opinion →</a></p>
+<p>Answer a few questions about your budget, driving and family. We’ll email you a personalised report with three recommended cars.</p><div class="price" style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px;flex-wrap:wrap"><span style="font-size:20px;color:#6b7280;text-decoration:line-through">₹999</span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;font-weight:700;color:#2563EB">Free</span><span style="background:#E6F7F1;color:#047857;font-weight:700;font-size:13px;border-radius:99px;padding:4px 12px">First report free</span></div><p style="margin-top:8px;font-size:14px">Not sure how much car you can afford? <a href="https://aarjav11-ux.github.io/car-budget/" style="color:var(--acc);font-weight:600">Take the Car Budget Check first →</a> · Already have cars in mind? <a href="https://aarjav11-ux.github.io/secondopinion/" style="color:#2563EB;font-weight:600">Get a quick second opinion →</a></p>
 <div class="facts"><span>⏱ About 5–6 minutes</span><span>6 short steps</span><span>Progress saves automatically</span></div>
 <a class="sample" href="sample-report.pdf" target="_blank" rel="noopener">
 <span class="sample-ic">PDF</span>
@@ -137,7 +137,7 @@ button:not(.ghost){box-shadow:0 6px 18px rgba(194,97,31,.25)}
 <p class="fb-err" id="fb-err">Please pick a star rating first.</p>
 <button type="button" class="fb-btn" id="fb-go">Send feedback</button></div>
 <div class="card fb-done" id="fb-done"><h3 style="margin:0">🙏 Thanks for the feedback!</h3><p style="color:var(--muted);margin:6px 0 0">It goes straight to us and helps make this better.</p></div>
-<div style="text-align:center;margin:18px 0 6px"><a href="https://aarjav11-ux.github.io/cars/" style="display:inline-block;background:#c2611f;color:#fff;font-weight:600;text-decoration:none;border-radius:10px;padding:12px 22px">← Back to RightWheel home</a></div>
+<div style="text-align:center;margin:18px 0 6px"><a href="https://aarjav11-ux.github.io/cars/" style="display:inline-block;background:#2563EB;color:#fff;font-weight:600;text-decoration:none;border-radius:10px;padding:12px 22px">← Back to PickWise Cars home</a></div>
 </section>
 
 </main>
@@ -278,7 +278,7 @@ document.getElementById('fb-go').onclick=async()=>{if(!fbStar){document.getEleme
  const b=document.getElementById('fb-go');b.disabled=true;b.textContent='Sending…';
  try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:'FEEDBACK · '+cname.value.trim(),contact:cemail.value.trim(),profile:{budget:'',fuel:'Rating '+fbStar+'/5',gearbox:'Ease: '+g('ease'),body:'Length: '+g('length'),confidence:'',warnings:[]},answers})})}catch(e){}
  document.getElementById('fb').style.display='none';document.getElementById('fb-done').style.display='block'};
-</script><p style="text-align:center;color:#6b7280;font-size:12.5px;margin:30px 0 90px">RightWheel by PickWise · Registered address: D204 Adarsh Lakefront, Bellandur, Bengaluru, Karnataka 560103</p><script>(function(){
+</script><p style="text-align:center;color:#6b7280;font-size:12.5px;margin:30px 0 90px">PickWise Cars · Registered address: D204 Adarsh Lakefront, Bellandur, Bengaluru, Karnataka 560103</p><script>(function(){
 var K='dbk:'+location.pathname,S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
 function go(){[].forEach.call(document.querySelectorAll('.q[data-n]'),function(b){if(b.querySelector('.dbk'))return;var n=b.dataset.n;
